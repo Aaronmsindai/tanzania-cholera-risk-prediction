@@ -1,1 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+jupyter-env/
+.streamlit/secrets.toml
+.DS_Store
+.vscode/
+.idea/
 .agents/
