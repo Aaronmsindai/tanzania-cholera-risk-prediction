@@ -1,4 +1,4 @@
-
+cat << 'EOF' > README.md
 # Tanzania Cholera Risk Prediction (Dar es Salaam)
 
 Machine learning early-warning prototype for cholera test positivity risk in Dar es Salaam, Tanzania, using the **CholeraClima-TZ** dataset (clinical, demographic, water/sanitation, meteorological, and geospatial variables).
@@ -140,9 +140,10 @@ Data Source
 CholeraClima-TZ: Integrated Cholera Cases, Geospatial and Meteorological Data for Epidemiological Analysis (Zenodo, Leo, Judith, 2026).
 EOF
 
-Then commit and push to GitHub:
+Then commit and push:
 
 ```bash
+git status
 git add README.md
 git commit -m "Update README with live demo link and visualizations"
 git push origin main
