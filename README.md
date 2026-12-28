@@ -1,6 +1,4 @@
-cd /Users/aaron/cholera-early-warning-tz
 
-cat << 'EOF' > README.md
 # Tanzania Cholera Risk Prediction (Dar es Salaam)
 
 Machine learning early-warning prototype for cholera test positivity risk in Dar es Salaam, Tanzania, using the **CholeraClima-TZ** dataset (clinical, demographic, water/sanitation, meteorological, and geospatial variables).
